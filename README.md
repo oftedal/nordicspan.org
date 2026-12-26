@@ -20,12 +20,12 @@ Open http://localhost:8000. For Claude Code, run `claude` from the repository di
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Homepage: hero, founding members, pillars, hubs, featured event, contact |
-| `ecosystem.html` | Bidirectional collaboration, programs and locations (current and planned hubs) |
+| `index.html` | Homepage: hero, pillars, founding members, bidirectional model, programs, locations, upcoming event, contact |
+| `about.html` | Why Nordicspan and the founding team |
 | `members.html` | Founding members and membership categories |
 | `events.html` | Upcoming events |
-| `about.html` | Mission and founding team |
-| `team.html` | Redirect to `about.html` (keeps old links working) |
+| `partners.html` | Partner types (no named partners until confirmed) |
+| `team.html`, `ecosystem.html` | Redirects from old URLs to `about.html` and the homepage |
 | `styles.css` | Shared responsive styles for all pages except `404.html` |
 | `gate.js` | Pre-launch password gate (client-side only, not real security) |
 | `favicon.svg` | Provisional Nordicspan brand mark |
