@@ -13,7 +13,8 @@ Guidance for Claude Code in this repository. Read `README.md` for hosting, domai
 ## Architecture
 
 - Static HTML and CSS. No framework, build step, backend, external fonts, scripts or tracking.
-- Styles are inline in `index.html`. Keep `404.html` visually consistent with it.
+- Shared styles are in `styles.css`. `404.html` stays self-contained with inline styles, kept visually consistent. Every content page loads `gate.js` synchronously in `<head>` while the pre-launch gate is active.
+- Team profiles in `team.html` are marked `PLACEHOLDER`. Replace them only with members the owner has confirmed.
 - Keep it this simple unless there is a compelling reason to change, and raise that with the owner first.
 - Keep the `CNAME` file (`nordicspan.org`) and `.nojekyll` file in place.
 

@@ -20,7 +20,10 @@ Open http://localhost:8000. For Claude Code, run `claude` from the repository di
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Landing page, including inline responsive styles |
+| `index.html` | Landing page |
+| `team.html` | Team page (placeholder profiles until members are confirmed) |
+| `styles.css` | Shared responsive styles for all pages except `404.html` |
+| `gate.js` | Pre-launch password gate (client-side only, not real security) |
 | `favicon.svg` | Provisional Nordicspan brand mark |
 | `404.html` | Fallback page |
 | `robots.txt`, `sitemap.xml` | Search engine discovery |
