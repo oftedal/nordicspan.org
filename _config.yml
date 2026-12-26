@@ -1,0 +1,6 @@
+# GitHub Pages builds this repository with Jekyll.
+# Site files have no front matter, so they are published unchanged.
+# Repository documentation is excluded from the public site.
+exclude:
+  - README.md
+  - CLAUDE.md
