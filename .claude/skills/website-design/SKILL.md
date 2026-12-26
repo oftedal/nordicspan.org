@@ -31,7 +31,7 @@ Read `CLAUDE.md` first for the hard rules: branch policy, no AWS or DNS changes,
 | --- | --- |
 | `index.html` | Hero, pillar strip, News (latest announcement and upcoming event), bidirectional model (green band), programs, locations, contact. **No founding members on the homepage** (owner's decision) |
 | `about.html` | Why Nordicspan (mission), founding team |
-| `members.html` | Founders (the five founding companies), Members (organizations that have joined), membership types: founders and companies, investors, operators and advisors |
+| `members.html` | Founders (the five founding companies); Members by category (Startups, Investors, Industrial, Commercial, Collaborating organizations); membership types |
 | `events.html` | Upcoming events (and a "Past" section once there are any) |
 | `partners.html` | Partner types: design partners, research and talent, channel partners. Add named partners only once the owner confirms them |
 
@@ -110,7 +110,12 @@ Use three cards per row (two at ≤960px, one at ≤690px). Prefer three or six 
 ```
 Use `class="status"` with the text "Hub" for active hubs.
 
-**Founders and members.** Both lists use the `.members` grid (five across on desktop), so they line up:
+**Member categories.** The Members section on `members.html` uses one row per category. Keep the category order. A category with no confirmed members shows `<li class="tba">To be announced</li>`:
+```html
+<ul class="member-groups"><li class="member-group"><h3>Startups</h3><ul class="group-members"><li>Guidan Inc</li><li>NorForge Inc</li></ul></li>…</ul>
+```
+
+**Founders.** Use the `.members` grid (five across on desktop):
 ```html
 <ul class="members"><li class="member">Germa&nbsp;AS</li>…</ul>
 ```
