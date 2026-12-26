@@ -2,6 +2,8 @@
 
 Guidance for Claude Code in this repository. Read `README.md` for hosting, domains and content guidelines.
 
+For any design, layout, page or copy change, follow the `website-design` skill (`.claude/skills/website-design/SKILL.md`) and run its `check.py` before handing over.
+
 ## Hard rules
 
 - Never push to `main` or `master`. Work on `agent/<topic>` or `fix/<topic>` branches and open a pull request.
