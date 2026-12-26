@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nordicspan — Two continents. One ecosystem.</title>
 <meta name="description" content="Nordicspan connects Nordic and Silicon Valley founders, customers, investors and operators to build better products, validate faster and scale internationally.">
+<meta name="robots" content="noindex, nofollow">
+<script>
+/* Pre-launch password gate. Not real security: it only keeps casual visitors out. */
+(function(){var H="4a82aa9d9c3519e696ca4b21cfce997233caac4e73781d606cbe84a6bffffe40";try{if(localStorage.getItem("ns-gate")===H)return}catch(e){}document.documentElement.className+=" locked"})();
+</script>
 <meta name="theme-color" content="#102b31">
 <meta property="og:title" content="Nordicspan — Two continents. One ecosystem.">
 <meta property="og:description" content="A permanent, two-way ecosystem connecting the Nordics and Silicon Valley.">
@@ -56,12 +61,33 @@ section{padding-block:104px}h2{font-size:clamp(43px,5vw,70px)}.sub{color:var(--m
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}.card{border:1px solid var(--line);background:#fafaf5;padding:32px;min-height:230px}.card h3{font-family:var(--serif);font-size:29px;font-weight:400;line-height:1.12;letter-spacing:-.035em;margin-bottom:14px}.card p{color:var(--muted);font-size:15px}.programs{border-top:1px solid var(--line)}.program-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:90px}.program-list{border-top:1px solid var(--line)}.program{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1.5fr;gap:24px;align-items:start}.program h3{font-size:17px;line-height:1.35}.program p{font-size:14px;color:var(--muted);line-height:1.55}
 .contact{background:var(--lime);padding-block:80px}.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}.contact h2{max-width:570px}.contact p{font-size:17px;margin-bottom:24px;max-width:475px}.contact .button{background:var(--ink);color:var(--white)}.contact .button:hover{background:#2e4c4c}
 footer{background:var(--deep);color:var(--paper);padding-block:42px}.footer-main{display:flex;justify-content:space-between;gap:35px;align-items:flex-start}.footer-main p{color:#adc0bd;font-size:13px;margin-top:16px}.footer-links{display:flex;flex-wrap:wrap;gap:22px;font-size:13px}.footer-links a{text-decoration:none}.footer-links a:hover{text-decoration:underline}.foot-bottom{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #3c5758;margin-top:32px;padding-top:21px;font-size:12px;color:#adc0bd}
+.gate{display:none}
+html.locked body>:not(.gate){display:none!important}
+html.locked .gate{display:grid;place-items:center;min-height:100vh;background:var(--deep);color:var(--paper);padding:32px}
+.gate form{width:min(420px,100%)}
+.gate .wordmark{margin-bottom:56px}
+.gate h1{font-size:clamp(40px,7vw,58px);margin-bottom:16px}
+.gate p{color:#c2d1ce;margin-bottom:28px}
+.gate label{display:block;font-size:11px;font-weight:750;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:10px}
+.gate .row{display:flex;gap:10px}
+.gate input{flex:1;min-width:0;font:inherit;font-size:16px;padding:14px 16px;border:1px solid #446361;background:#102b31;color:var(--paper);border-radius:0}
+.gate input:focus-visible{outline:3px solid #b1c564;outline-offset:2px}
+.gate button{border:0;cursor:pointer;font-family:inherit}
+.gate .error{color:#f0b8a8;font-size:14px;margin:14px 0 0;min-height:1.6em}
 @media(max-width:960px){.wrap{width:calc(100% - 56px)}nav{gap:16px}.hero .wrap{min-height:560px;padding-block:68px}.visual{height:350px}.intro-grid,.program-grid{gap:45px}.cards{grid-template-columns:repeat(2,1fr)}section{padding-block:75px}.contact .wrap{gap:35px}}
 @media(max-width:690px){.wrap{width:calc(100% - 36px)}.header .wrap{min-height:0;padding-block:17px;flex-wrap:wrap;gap:18px}.wordmark{font-size:26px}nav{width:100%;gap:16px;flex-wrap:wrap;font-size:12px}.nav-cta{padding:5px 11px;margin-left:auto}.hero .wrap{display:block;min-height:0;padding-block:58px 26px}.hero h1{font-size:clamp(52px,12vw,76px)}.lead{font-size:17px;margin-top:24px}.visual{height:300px;max-width:420px;margin:22px auto 0}.visual-caption{bottom:1px}.strip .wrap{display:block}.pillar,.pillar:first-child{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}.pillar:last-child{border-bottom:0}.intro-grid,.section-top,.program-grid,.contact .wrap{display:block}.intro-grid .copy{padding-top:28px}.section-top .sub{margin-top:20px}.routes{display:block}.route,.route+.route{padding:26px 0;border-left:0}.route+.route{border-top:1px solid #b6c3b4}.cards{grid-template-columns:1fr;gap:12px;margin-top:28px}.card{padding:26px;min-height:0}.program-list{margin-top:28px}.program{grid-template-columns:1fr;gap:8px}.contact p{margin-top:24px}.footer-main,.foot-bottom{display:block}.footer-links{margin-top:22px}.foot-bottom span{display:block;margin-bottom:8px}section{padding-block:58px}h2{font-size:47px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
+<div class="gate"><form id="gate-form" autocomplete="off"><span class="wordmark"><span class="mark" aria-hidden="true"></span>nordicspan</span><h1>Coming soon.</h1><p>This site is not yet public. Please enter the password to continue.</p><label for="gate-pw">Password</label><div class="row"><input id="gate-pw" type="password" required autofocus><button class="button" type="submit">Enter</button></div><p class="error" id="gate-error" role="alert"></p></form></div>
+<script>
+(function(){var H="4a82aa9d9c3519e696ca4b21cfce997233caac4e73781d606cbe84a6bffffe40",f=document.getElementById("gate-form");if(!f)return;
+f.addEventListener("submit",function(e){e.preventDefault();var v=document.getElementById("gate-pw").value,err=document.getElementById("gate-error");
+if(!window.crypto||!crypto.subtle){err.textContent="Your browser cannot verify the password.";return}
+crypto.subtle.digest("SHA-256",new TextEncoder().encode(v)).then(function(b){var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");
+if(h===H){try{localStorage.setItem("ns-gate",H)}catch(e){}document.documentElement.classList.remove("locked");document.getElementById("main").focus&&window.scrollTo(0,0)}else{err.textContent="Incorrect password. Please try again.";document.getElementById("gate-pw").select()}})})})();
+</script>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="wrap"><a class="wordmark" href="#top" aria-label="Nordicspan home"><span class="mark" aria-hidden="true"></span>nordicspan</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#ecosystem">Ecosystem</a><a href="#programs">Programs</a><a class="nav-cta" href="#connect">Get involved</a></nav></div></header>
 <main id="main">
