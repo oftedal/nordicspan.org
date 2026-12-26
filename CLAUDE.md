@@ -9,17 +9,17 @@ For any design, layout, page or copy change, follow the `website-design` skill (
 - Never push to `main` or `master`. Work on `agent/<topic>` or `fix/<topic>` branches and open a pull request.
 - No force pushes, no branch or tag deletion, no tags.
 - Do not modify AWS (CloudFront, Route 53, ACM) or DNS unless the owner explicitly asks.
-- Do not publish unconfirmed founding members, partners, events, dates or funding. Confirmed founding members (listed on `index.html` and `members.html`): 4E Capital AS, Aars AS, AMESTO Group AS, CLG Partners, Germa AS. Confirmed events are listed on `events.html`.
+- Do not publish unconfirmed founding members, partners, events, dates or funding. Confirmed founding members (listed on `index.html` and `members.html`): 4E Capital AS, Aars AS, AMESTO Group AS, CLG Partners, Germa AS. Confirmed events are listed on `events.html`. There are no confirmed partners yet, so `partners.html` describes partner types only.
 - Treat `hello@nordicspan.org` as unconfirmed until the owner says otherwise.
 
 ## Architecture
 
 - Static HTML and CSS. No framework, build step, backend, external fonts, scripts or tracking.
 - Shared styles are in `styles.css`. `404.html` stays self-contained with inline styles, kept visually consistent. Every content page loads `gate.js` synchronously in `<head>` while the pre-launch gate is active.
-- All pages share one editorial layout: dark page header, then `section.section > .rail` (label column + content), `.ruled` lists, a single lime `.cta` (`id="contact"`, the target of the header's Get involved link) and a minimal footer. Reuse these components instead of adding cards or new patterns.
-- Header navigation: Ecosystem, Members, Events, About, Get involved. Keep the header, footer and `<head>` identical across pages apart from the title, description, canonical URL and `aria-current`.
-- Keep the homepage short: detail belongs on Ecosystem (programs, locations, collaboration), Members (members, categories) or About (mission, team).
-- The founding team is on `about.html`. There are no advisors yet. Do not add placeholder profiles.
+- The visual style is the original Nordicspan design: dark hero and page headers, the pillar strip, light-green (`.model`) bands, bordered cards, ruled lists and a lime contact box. The owner rejected a sparse, text-only "editorial" refactor, so do not strip pages back to plain rules and text. The `website-design` skill documents the components.
+- Header navigation: About, Members, Events, Partners, plus the `Get involved` button (`href="#contact"`). Keep the header, footer and `<head>` identical across pages apart from the title, description, canonical URL and `aria-current`.
+- Every page ends `<main>` with exactly one lime `section.contact#contact`.
+- Founding team: `about.html`. Founding members: `index.html` and `members.html`. There are no named partners or advisors yet. Do not add placeholder profiles or partner names.
 - Keep it this simple unless there is a compelling reason to change, and raise that with the owner first.
 - Keep the `CNAME` file (`nordicspan.org`) and `_config.yml` in place. Pages builds with Jekyll. Do not add front matter to site files, and add any new repository-only files to `exclude` in `_config.yml`.
 
