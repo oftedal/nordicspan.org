@@ -110,9 +110,9 @@ Use three cards per row (two at ≤960px, one at ≤690px). Prefer three or six 
 ```
 Use `class="status"` with the text "Hub" for active hubs.
 
-**Member categories.** The Members section on `members.html` uses one row per category. Keep the category order. A category with no confirmed members shows `<li class="tba">To be announced</li>`:
+**Member categories.** The Members section on `members.html` uses one row per category. Keep the category order. Link member names to their website when the owner provides it. A category with no confirmed members shows `<li class="tba">To be announced</li>`:
 ```html
-<ul class="member-groups"><li class="member-group"><h3>Startups</h3><ul class="group-members"><li>Guidan Inc</li><li>NorForge Inc</li></ul></li>…</ul>
+<ul class="member-groups"><li class="member-group"><h3>Startups</h3><ul class="group-members"><li><a href="https://guidan.io/" target="_blank" rel="noopener">Guidan Inc<span class="ext" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>…</ul></li>…</ul>
 ```
 
 **People.** About page. Use the `.people` grid (three across on desktop) and `.person` cards with initials:
