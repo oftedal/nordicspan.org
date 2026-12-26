@@ -22,7 +22,7 @@ Open http://localhost:8000. For Claude Code, run `claude` from the repository di
 | --- | --- |
 | `index.html` | Homepage: hero, pillars, news (upcoming events), bidirectional model, programs, locations, contact |
 | `about.html` | Why Nordicspan and the founding team |
-| `members.html` | Founders, members and membership categories |
+| `members.html` | Members by category and membership types |
 | `events.html` | Upcoming events |
 | `partners.html` | Partner types (no named partners until confirmed) |
 | `team.html`, `ecosystem.html` | Redirects from old URLs to `about.html` and the homepage |
