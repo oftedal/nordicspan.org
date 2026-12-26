@@ -29,9 +29,9 @@ Read `CLAUDE.md` first for the hard rules: branch policy, no AWS or DNS changes,
 
 | Page | Content |
 | --- | --- |
-| `index.html` | Hero, pillar strip, News (latest announcement and upcoming event), bidirectional model (green band), programs, locations, contact. **No founding members on the homepage** (owner's decision) |
+| `index.html` | Hero, pillar strip, News (latest announcement and upcoming event), bidirectional model (green band), programs, locations, contact. **No founders list on the homepage** (owner's decision) |
 | `about.html` | Why Nordicspan (mission), founding team |
-| `members.html` | Founders (the five founding companies); Members by category (Startups, Investors, Industrial, Commercial, Collaborating organizations); membership types |
+| `members.html` | Members by category (Startups, Investors, Industrial, Commercial, Collaborating organizations), membership types. **No founders list** (owner's decision): founders appear only through the founding team on About |
 | `events.html` | Upcoming events (and a "Past" section once there are any) |
 | `partners.html` | Partner types: design partners, research and talent, channel partners. Add named partners only once the owner confirms them |
 
@@ -114,12 +114,6 @@ Use `class="status"` with the text "Hub" for active hubs.
 ```html
 <ul class="member-groups"><li class="member-group"><h3>Startups</h3><ul class="group-members"><li>Guidan Inc</li><li>NorForge Inc</li></ul></li>…</ul>
 ```
-
-**Founders.** Use the `.members` grid (five across on desktop):
-```html
-<ul class="members"><li class="member">Germa&nbsp;AS</li>…</ul>
-```
-List members alphabetically and put `&nbsp;` before the legal suffix.
 
 **People.** About page. Use the `.people` grid (three across on desktop) and `.person` cards with initials:
 ```html
