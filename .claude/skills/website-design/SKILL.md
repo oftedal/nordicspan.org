@@ -23,7 +23,7 @@ Read `CLAUDE.md` first for the hard rules: branch policy, no AWS or DNS changes,
 2. **Visual rhythm.** Alternate the paper background with the green `.model` band (never two green bands in a row), and use cards for parallel items. Every page ends with the lime contact box.
 3. **Consistent hierarchy.** Sections open with `.section-top`: an eyebrow, a serif `h2`, and an optional `.sub` on the right. The exceptions are the hero, the pillar strip and the program list, which uses `.program-grid`. Reuse the components below instead of inventing new ones.
 4. **Don't repeat.** Each piece of content has one home page (see Site map). The homepage News section may summarize the latest events, with a link to the full page.
-5. **Facts only.** Never invent members, partners, people, quotes, numbers, dates or events. No visible placeholders. There are no named partners or advisors yet.
+5. **Facts only.** Never invent members, partners, people, quotes, numbers, dates or events. No visible placeholders, with one owner-approved exception: the "TBD" card for the Aars AS representative on the About page. Replace it only when the owner names the person. There are no named partners or advisors yet.
 
 ## Site map
 
@@ -116,7 +116,7 @@ Use `class="status"` with the text "Hub" for active hubs.
 ```
 List members alphabetically and put `&nbsp;` before the legal suffix.
 
-**People.** About page. Use the `.people` grid (four across) and `.person` cards with initials:
+**People.** About page. Use the `.people` grid (three across on desktop) and `.person` cards with initials:
 ```html
 <article class="person"><div class="avatar" aria-hidden="true">AS</div><h3>Full Name</h3><p class="role">Company&nbsp;AS</p><p class="location">Oslo · Silicon Valley</p><p class="bio">One or two factual sentences.</p></article>
 ```
