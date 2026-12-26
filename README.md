@@ -20,7 +20,7 @@ Open http://localhost:8000. For Claude Code, run `claude` from the repository di
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Homepage: hero, pillars, founding members, bidirectional model, programs, locations, upcoming event, contact |
+| `index.html` | Homepage: hero, pillars, news (upcoming events), bidirectional model, programs, locations, contact |
 | `about.html` | Why Nordicspan and the founding team |
 | `members.html` | Founding members and membership categories |
 | `events.html` | Upcoming events |

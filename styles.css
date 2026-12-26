@@ -73,8 +73,6 @@ nav a[aria-current=page]{text-decoration:underline;text-underline-offset:5px}
 .person .role{font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;margin:8px 0 14px}
 .person .bio{color:var(--muted);font-size:15px}
 .members{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink)}.member{font-family:var(--serif);font-size:25px;letter-spacing:-.03em;line-height:1.2;padding:34px 24px 34px 0;border-bottom:1px solid var(--line)}.member+.member{padding-left:24px;border-left:1px solid var(--line)}
-.founders{border-bottom:1px solid var(--line)}.founders .members{margin-top:0}
-.events-home{background:#e5e9dc}.events-home .event-list{border-top-color:#b6c3b4}.events-home .event{border-bottom-color:#b6c3b4}
 .more{margin-top:28px;font-size:14px}main .text-link:hover{color:var(--muted)}.hero .text-link:hover{color:var(--lime)}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .event-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
