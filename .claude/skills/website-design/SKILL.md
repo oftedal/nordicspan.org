@@ -31,7 +31,7 @@ Read `CLAUDE.md` first for the hard rules: branch policy, no AWS or DNS changes,
 | --- | --- |
 | `index.html` | Hero, pillar strip, News (latest announcement and upcoming event), bidirectional model (green band), programs, locations, contact. **No founding members on the homepage** (owner's decision) |
 | `about.html` | Why Nordicspan (mission), founding team |
-| `members.html` | Founding members, membership types: founders and companies, investors, operators and advisors |
+| `members.html` | Founders (the five founding companies), Members (organizations that have joined), membership types: founders and companies, investors, operators and advisors |
 | `events.html` | Upcoming events (and a "Past" section once there are any) |
 | `partners.html` | Partner types: design partners, research and talent, channel partners. Add named partners only once the owner confirms them |
 
@@ -110,7 +110,7 @@ Use three cards per row (two at ≤960px, one at ≤690px). Prefer three or six 
 ```
 Use `class="status"` with the text "Hub" for active hubs.
 
-**Founding members.** Use the `.members` grid (five across on desktop):
+**Founders and members.** Both lists use the `.members` grid (five across on desktop), so they line up:
 ```html
 <ul class="members"><li class="member">Germa&nbsp;AS</li>…</ul>
 ```
