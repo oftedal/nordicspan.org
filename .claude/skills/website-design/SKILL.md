@@ -118,7 +118,7 @@ List members alphabetically and put `&nbsp;` before the legal suffix.
 
 **People.** About page. Use the `.people` grid (four across) and `.person` cards with initials:
 ```html
-<article class="person"><div class="avatar" aria-hidden="true">AS</div><h3>Full Name</h3><p class="role">Company&nbsp;AS</p><p class="bio">One or two factual sentences.</p></article>
+<article class="person"><div class="avatar" aria-hidden="true">AS</div><h3>Full Name</h3><p class="role">Company&nbsp;AS</p><p class="location">Oslo · Silicon Valley</p><p class="bio">One or two factual sentences.</p></article>
 ```
 
 **Event.** Events page, and the homepage News section (`section.news#news`, eyebrow "News", directly under the pillar strip):
