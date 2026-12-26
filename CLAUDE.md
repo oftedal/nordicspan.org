@@ -15,7 +15,7 @@ Guidance for Claude Code in this repository. Read `README.md` for hosting, domai
 - Static HTML and CSS. No framework, build step, backend, external fonts, scripts or tracking.
 - Styles are inline in `index.html`. Keep `404.html` visually consistent with it.
 - Keep it this simple unless there is a compelling reason to change, and raise that with the owner first.
-- Keep the `CNAME` file (`nordicspan.org`) and `.nojekyll` file in place.
+- Keep the `CNAME` file (`nordicspan.org`) and `_config.yml` in place. Pages builds with Jekyll. Do not add front matter to site files, and add any new repository-only files to `exclude` in `_config.yml`.
 
 ## Before opening a PR
 

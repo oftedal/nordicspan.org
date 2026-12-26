@@ -25,7 +25,7 @@ Open http://localhost:8000. For Claude Code, run `claude` from the repository di
 | `404.html` | Fallback page |
 | `robots.txt`, `sitemap.xml` | Search engine discovery |
 | `CNAME` | GitHub Pages custom domain (`nordicspan.org`) |
-| `.nojekyll` | Serve files as-is, without Jekyll processing |
+| `_config.yml` | Keeps repository docs (`README.md`, `CLAUDE.md`) off the public site |
 
 ## Workflow
 
