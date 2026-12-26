@@ -3,7 +3,7 @@
    To change the password, replace H with the SHA-256 hex digest of the new one:
    printf 'new-password' | sha256sum */
 (function () {
-  var H = "4a82aa9d9c3519e696ca4b21cfce997233caac4e73781d606cbe84a6bffffe40", KEY = "ns-gate";
+  var H = "5313e5bf17148de844ff74be3663d47c6e361ca469b30a36337701233c89a15e", KEY = "ns-gate";
   try { if (localStorage.getItem(KEY) === H) return; } catch (e) {}
   var html = document.documentElement;
   html.classList.add("locked");
