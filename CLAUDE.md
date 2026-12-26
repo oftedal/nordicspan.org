@@ -9,7 +9,7 @@ For any design, layout, page or copy change, follow the `website-design` skill (
 - Never push to `main` or `master`. Work on `agent/<topic>` or `fix/<topic>` branches and open a pull request.
 - No force pushes, no branch or tag deletion, no tags.
 - Do not modify AWS (CloudFront, Route 53, ACM) or DNS unless the owner explicitly asks.
-- Do not publish unconfirmed founding members, partners, events, dates or funding. Confirmed founders (listed on `members.html` under Founders): 4E Capital AS, Aars AS, AMESTO Group AS, CLG Partners, Germa AS. Confirmed members (listed under Members): Guidan, NorForge Inc. Confirmed events are listed on `events.html`. There are no confirmed partners yet, so `partners.html` describes partner types only.
+- Do not publish unconfirmed founding members, partners, events, dates or funding. Confirmed founders (listed on `members.html` under Founders): 4E Capital AS, Aars AS, AMESTO Group AS, CLG Partners, Germa AS. Members are grouped by category on `members.html`: Startups (Guidan Inc, NorForge Inc), Investors, Industrial, Commercial and Collaborating organizations. Empty categories show "To be announced". Open Innovation Lab is a prospective collaborating organization but is NOT confirmed. Do not name it until the owner confirms. Confirmed events are listed on `events.html`. There are no confirmed partners yet, so `partners.html` describes partner types only.
 - Treat `hello@nordicspan.org` as unconfirmed until the owner says otherwise.
 
 ## Architecture
