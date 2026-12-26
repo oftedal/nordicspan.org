@@ -2,11 +2,13 @@
 
 **Two continents. One ecosystem.**
 
-Public website for Nordicspan, an emerging founder-led, bidirectional Nordic–Silicon Valley technology ecosystem.
+Public website for Nordicspan, a permanent, founder-led, bidirectional ecosystem connecting the Nordics and Silicon Valley.
+
+Live at https://nordicspan.org.
 
 ## Development
 
-Plain HTML and CSS. No package manager, build command, external font, or third-party runtime is required.
+Plain HTML and CSS. No framework, package manager, build step, external font, or third-party runtime.
 
 ```sh
 git clone https://github.com/oftedal/nordicspan.org.git
@@ -14,31 +16,48 @@ cd nordicspan.org
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. For Claude Code, run `claude` from the repository directory in another terminal.
+Open http://localhost:8000. For Claude Code, run `claude` from the repository directory (see `CLAUDE.md`).
 
-- `index.html`: landing page and responsive styles
-- `favicon.svg`: provisional Nordicspan brand mark
-- `404.html`: fallback page
-- `robots.txt`, `sitemap.xml`: search engine discovery
-- `.nojekyll`: deploy the files without Jekyll processing
+| File | Purpose |
+| --- | --- |
+| `index.html` | Landing page, including inline responsive styles |
+| `favicon.svg` | Provisional Nordicspan brand mark |
+| `404.html` | Fallback page |
+| `robots.txt`, `sitemap.xml` | Search engine discovery |
+| `CNAME` | GitHub Pages custom domain (`nordicspan.org`) |
+| `.nojekyll` | Serve files as-is, without Jekyll processing |
 
-## Deploy
+## Workflow
 
-GitHub Pages is configured to deploy from the root of `main`. Commit and push changes and monitor the Pages build in GitHub Actions. Until the custom domain is active, the expected Pages URL is https://oftedal.github.io/nordicspan.org/.
+`main` is production and is protected.
 
-## Custom domain
+1. Create a branch: `agent/<topic>` (agents) or `fix/<topic>`.
+2. Commit and push the branch.
+3. Open a pull request against `main` and review the changes locally.
+4. Merging to `main` redeploys the site automatically.
 
-1. Verify nordicspan.org in the owner's GitHub Pages account settings, using the TXT record generated there. Retain that record.
-2. Set the GitHub Pages repository custom domain to `nordicspan.org` (GitHub adds a CNAME file).
-3. Configure apex A records for GitHub Pages and a `www` CNAME pointing to `oftedal.github.io`. Keep DNS-only while provisioning the certificate; do not change mail records.
-4. Wait for DNS to resolve and enable Enforce HTTPS in Pages settings.
-5. Configure nordicspan.net and nordicspan.no (including www variants) to permanently redirect to the canonical domain; preserve paths and query strings.
+## Hosting and domains
 
-See [GitHub Pages custom-domain documentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+- **nordicspan.org:** the canonical site. It is served by GitHub Pages from the root of `main`, with HTTPS enforced and the domain verified in GitHub.
+- **nordicspan.no and nordicspan.net (plus `www`):** these permanently redirect (HTTP 301) to `https://nordicspan.org`, preserving the path and query string.
 
-## Content and launch notes
+All DNS is managed in Amazon Route 53. The secondary domains share one CloudFront distribution:
 
-- The site uses English, with a provisional brand identity.
-- Programs are described as being developed. Do not announce members, dates, partnerships or funding details until approved for public release.
-- Confirm that hello@nordicspan.org exists and receives mail before launch, or replace the mailto address in index.html.
-- The site has no tracking, external scripts, or contact form backend.
+- Distribution: `E2IG4PD374R2ZR` (`d2uwqd7i73z747.cloudfront.net`)
+- Redirect logic: CloudFront Function `nordicspan-canonical-redirect`
+- TLS: AWS Certificate Manager (`us-east-1`), minimum policy `TLSv1.2_2025`
+- DNS: Route 53 A and AAAA alias records pointing to the distribution
+
+Do not change AWS or DNS configuration as part of website work.
+
+See the [GitHub Pages custom-domain documentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+
+## Content guidelines
+
+- English is the primary language. The tone should be premium, Scandinavian and institutional.
+- Present Nordicspan as a permanent ecosystem, not an event organizer, consultancy or traditional accelerator.
+- Emphasize founder-led collaboration, design partners, product validation, customer access and international commercialization.
+- Describe programs as being developed. Do not announce members, partnerships, events, dates or funding until they are approved for public release.
+- The visual identity is provisional.
+- Confirm that `hello@nordicspan.org` exists and receives mail before relying on it, or replace the mailto address in `index.html`.
+- No tracking, external scripts or contact-form backend.
