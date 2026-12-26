@@ -9,7 +9,7 @@ For any design, layout, page or copy change, follow the `website-design` skill (
 - Never push to `main` or `master`. Work on `agent/<topic>` or `fix/<topic>` branches and open a pull request.
 - No force pushes, no branch or tag deletion, no tags.
 - Do not modify AWS (CloudFront, Route 53, ACM) or DNS unless the owner explicitly asks.
-- Do not publish unconfirmed founding members, partners, events, dates or funding. Confirmed founding members (listed on `members.html`): 4E Capital AS, Aars AS, AMESTO Group AS, CLG Partners, Germa AS. Confirmed events are listed on `events.html`. There are no confirmed partners yet, so `partners.html` describes partner types only.
+- Do not publish unconfirmed founding members, partners, events, dates or funding. Confirmed founders (listed on `members.html` under Founders): 4E Capital AS, Aars AS, AMESTO Group AS, CLG Partners, Germa AS. Confirmed members (listed under Members): Guidan, NorForge Inc. Confirmed events are listed on `events.html`. There are no confirmed partners yet, so `partners.html` describes partner types only.
 - Treat `hello@nordicspan.org` as unconfirmed until the owner says otherwise.
 
 ## Architecture
